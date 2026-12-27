@@ -10,7 +10,7 @@ Suppose your team wants older issues to move up the queue. You can write a ranki
 
 ### Try it yourself
 
-[Open the issue tracker demo](https://restact.org/issues/?implement=122) at feature request #122. Give older issues extra points and see how the order changes.
+[Open the issue tracker demo](https://restact.org/issues/?implement=122). Give older issues extra points and see how the order changes.
 
 To build your own feature, [run the Rust server locally](https://restact.org/start/) or [add REST:ACT to an Express or Hono app](https://restact.org/start/app/).
 
